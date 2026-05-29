@@ -38,7 +38,7 @@ User Prompt
 
 - Python 3.12+
 - Node.js 20+
-- Anthropic API key (`ANTHROPIC_API_KEY`)
+- API key , (OpenAPI , Gemini , Anthropic , or any open/free llm model)
 
 ### 2. Backend
 
